@@ -1,4 +1,4 @@
-# 🤖 Wiki — Microsoft Fabric Data Agent
+# Wiki — Microsoft Fabric Data Agent
 ## Guide Step-by-Step : De l'activation de la capacité au déploiement multi-canal
 
 > **Statut :** Preview (certaines fonctionnalités)  
@@ -944,8 +944,6 @@ fabric_client.beta.threads.delete(thread_id=thread.id)
 | Foundry Agent + Fabric Tool | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/fabric |
 | Vue d'ensemble Copilot in Fabric | https://learn.microsoft.com/en-us/fabric/fundamentals/copilot-fabric-overview |
 
----
 
-*Wiki généré en mars 2026 — Basé sur la documentation officielle Microsoft Learn. Ce guide reflète l'état Preview de la fonctionnalité Data Agent. Vérifier régulièrement les mises à jour sur [Microsoft Learn](https://learn.microsoft.com/en-us/fabric/data-science/).*
 
 
