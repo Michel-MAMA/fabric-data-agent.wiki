@@ -180,14 +180,22 @@ Pour que le Data Agent soit accessible dans **Copilot Power BI** :
 
 ### 5.1 Créer un nouveau workspace
 
-1. Dans Fabric, cliquez sur **Workspaces** dans la navigation gauche
+1. Dans Fabric, cliquez sur **Workspaces** dans la navigation gauche  
 2. Cliquez sur **+ New workspace**
-3. Donnez un nom descriptif (ex : `WS-DataAgent-Production`)
-4. Dans les paramètres avancés, sélectionnez le **mode licence** :
-   - **Fabric capacity** → sélectionnez votre capacité F2+
-   - **Premium capacity** → sélectionnez votre capacité P1+
 
-<img src="[URL_DE_VOTRE_IMAGE](https://github.com/Michel-MAMA/fabric-dataagent/blob/b5a3087d978da17d4bdd5b0c0ae20b79bfbf60d2/Name%20the%20workspace.png)" width="50%">
+   <img src="https://raw.githubusercontent.com/Michel-MAMA/fabric-data-agent/57be8cb080df52b7f45dbbe836724ed5d835374f/images/Workspace%20creation.png" width="25%">
+
+3. Donnez un nom descriptif (ex : `WS-DataAgent-Production`)
+
+   <img src="https://raw.githubusercontent.com/Michel-MAMA/fabric-data-agent/57be8cb080df52b7f45dbbe836724ed5d835374f/images/Name%20the%20workspace.png" width="50%">
+
+4. Dans les paramètres avancés, sélectionnez le **mode licence** :
+   - **Fabric capacity** → sélectionnez votre capacité F2+  
+   - **Premium capacity** → sélectionnez votre capacité P1+  
+
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/669a096eeaa90aab7c6605d2b90537b87e0821f1/images/workspace-licence-assignment.png" width="50%">
+
+
 
 ### 5.2 Assigner la capacité au workspace
 
@@ -217,13 +225,23 @@ Le Data Agent supporte **jusqu'à 5 sources de données** en combinaison libre.
 #### Créer un Lakehouse
 
 1. Dans le workspace, cliquer **+ New item**
+
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/669a096eeaa90aab7c6605d2b90537b87e0821f1/images/create%20item%20for%20noteboke.png" width="50%">
+
 2. Rechercher **Lakehouse** et le créer
+
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/669a096eeaa90aab7c6605d2b90537b87e0821f1/images/creation%20of%20lake%20house.png" width="50%">
+
 3. Nommer le Lakehouse (ex : `LH_SalesData`)
 
 #### Charger les données via Notebook (exemple AdventureWorks)
 
 1. Créer un **Notebook** dans le workspace
+
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/669a096eeaa90aab7c6605d2b90537b87e0821f1/images/create%20item%20for%20noteboke.png" width="50%">
+
 2. Dans l'Explorer, sélectionner **+ Data sources** et lier le Lakehouse
+
 3. Coller le code suivant dans une cellule :
 
 ```python
@@ -242,7 +260,12 @@ for table in (pbar := tqdm(df_tables['table'].values)):
 ```
 
 4. Cliquer **Run all**
+
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/669a096eeaa90aab7c6605d2b90537b87e0821f1/images/runall.png" width="50%">
+
 5. Après exécution, **arrêter la session Notebook** (Notebook toolbar → Stop session)
+
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/669a096eeaa90aab7c6605d2b90537b87e0821f1/images/stopsession.png" width="50%">
 
 > ⚠️ Ne pas laisser un Notebook tourner indéfiniment — cela consomme de la capacité Fabric.
 
@@ -271,12 +294,20 @@ for table in (pbar := tqdm(df_tables['table'].values)):
 ### 7.1 Création de l'item
 
 1. Dans votre workspace, cliquer **+ New item**
+
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/669a096eeaa90aab7c6605d2b90537b87e0821f1/images/create%20item%20for%20noteboke.png" width="50%">
+
 2. Dans l'onglet **All items**, rechercher **Fabric data agent**
 3. Sélectionner l'option
+
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/669a096eeaa90aab7c6605d2b90537b87e0821f1/images/data%20agent%20item.png" width="50%">
 
 ### 7.2 Nommer le Data Agent
 
 1. Une fenêtre s'ouvre pour saisir le nom
+
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/669a096eeaa90aab7c6605d2b90537b87e0821f1/images/dataagentcreation.png" width="50%">
+
 2. Choisir un nom descriptif (ex : `DA-SalesInsights`, `DA-HRAnalytics`)
 3. Cliquer **Create**
 
@@ -285,6 +316,8 @@ L'interface du Data Agent s'ouvre avec :
 - Un **chat de test** au centre
 - Des **boutons de configuration** à droite
 
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/669a096eeaa90aab7c6605d2b90537b87e0821f1/images/dataagent%20interface.png" width="50%">
+
 ---
 
 ## 8. Étape 6 — Configurer le Data Agent
@@ -292,6 +325,9 @@ L'interface du Data Agent s'ouvre avec :
 ### 8.1 Ajouter les sources de données
 
 1. Dans le panneau Explorer, cliquer **+ Data sources**
+
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/669a096eeaa90aab7c6605d2b90537b87e0821f1/images/data%20agent%20data%20source.png" width="50%">
+
 2. Sélectionner le type de source (Lakehouse, Warehouse, PBI Semantic Model, KQL Database, Ontologie)
 3. Naviguer vers la source souhaitée et cliquer **Add**
 4. Répéter pour chaque source (maximum 5 sources)
@@ -309,13 +345,18 @@ L'interface du Data Agent s'ouvre avec :
 > - `dimproduct`, `dimproductcategory`
 > - `factinternetsales`, `factresellersales`
 
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/669a096eeaa90aab7c6605d2b90537b87e0821f1/images/table%20selected.png" width="50%">
+
 ### 8.3 Ajouter des instructions (Data Agent Instructions)
 
 Les instructions guident l'IA dans le choix de la bonne source et dans l'interprétation des questions.
 
 1. Cliquer sur **Data agent instructions** (bouton à droite)
+
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/669a096eeaa90aab7c6605d2b90537b87e0821f1/images/agent%20instruction.png" width="50%">
+
 2. Le panneau des instructions s'ouvre
-3. Rédiger des instructions claires, par exemple :
+3. Rédiger des instructions claires, par exemple:  
 
 ```
 Cette source de données contient des informations de ventes AdventureWorks.
@@ -338,10 +379,12 @@ Retourner les résultats en français si la question est en français.
 
 Les exemples de paires question/requête améliorent significativement la précision des réponses.
 
-1. Cliquer sur **Example queries** (bouton à droite)
+1. Cliquer sur **Setup** (bouton à gauche fenêtre explorer)
 2. Sélectionner la source de données concernée
 3. Cliquer **Add or Edit Example Queries**
 4. Ajouter des paires question → SQL/KQL
+
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/77e425a23251210aa5f3b8c221e74e9b263bafad/images/Dataagentquery.png" width="50%">
 
 **Exemple pour un Lakehouse :**
 
@@ -411,7 +454,11 @@ La publication crée une **version en lecture seule** partageable avec d'autres 
 ### 10.1 Processus de publication
 
 1. Cliquer sur le bouton **Publish** en haut de l'interface
+
 2. La fenêtre **Publish data agent** s'ouvre
+
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/77e425a23251210aa5f3b8c221e74e9b263bafad/images/publish.png" width="50%">
+
 3. Rédiger une **description détaillée** de l'agent, par exemple :
 
 ```
@@ -438,6 +485,9 @@ Après avoir amélioré le Draft, republier pour mettre à jour la version parta
 
 1. Vérifier le Draft en mode test
 2. Comparer Draft vs Published avec les mêmes questions
+
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/77e425a23251210aa5f3b8c221e74e9b263bafad/images/draft%20publish.png" width="50%">
+
 3. Si satisfaisant, cliquer **Publish** à nouveau
 
 ---
@@ -449,6 +499,8 @@ Après avoir amélioré le Draft, republier pour mettre à jour la version parta
 1. Dans le workspace ou depuis l'interface du Data Agent, cliquer **Share**
 2. Saisir les adresses email des utilisateurs ou groupes de sécurité
 3. Sélectionner le niveau de permission approprié
+
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/77e425a23251210aa5f3b8c221e74e9b263bafad/images/draft%20publish.png" width="50%">
 
 ### 11.2 Modèles de permissions du Data Agent
 
@@ -492,6 +544,9 @@ Si vous partagez avant de publier :
 ### 12.2 Accéder au Data Agent depuis Copilot Power BI
 
 1. Dans Fabric/Power BI, cliquer sur le bouton **Copilot** dans la navigation gauche
+
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/77e425a23251210aa5f3b8c221e74e9b263bafad/images/copilotstandalone.png" width="10%">
+
 2. Dans la zone de chat en bas, cliquer **Add items for better results**
 3. Sélectionner **Data agents** dans la fenêtre
 4. Choisir votre Data Agent dans la liste (seuls les agents accessibles sont visibles)
@@ -630,7 +685,19 @@ Cette intégration permet à vos agents Azure AI d'utiliser le Data Agent comme 
 - L'agent Fabric doit être **Published** (récupérer l'URL publiée)
 - Le Data Agent Fabric et Azure AI Foundry doivent être sur le **même tenant**
 - Se connecter avec le **même compte** sur Fabric et Foundry
+
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/77e425a23251210aa5f3b8c221e74e9b263bafad/images/foundrycreation.png" width="50%">
+
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/77e425a23251210aa5f3b8c221e74e9b263bafad/images/foundrycreation2.png" width="50%">
+
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/77e425a23251210aa5f3b8c221e74e9b263bafad/images/foundrydataagent.png" width="50%">
+
 - Rôle **Azure AI Developer** (RBAC) minimum pour les développeurs et utilisateurs finaux
+
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/77e425a23251210aa5f3b8c221e74e9b263bafad/images/permission%20foundry.png" width="50%">
+
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/77e425a23251210aa5f3b8c221e74e9b263bafad/images/azure%20ai%20developer.png" width="50%">
+
 - Permission **Read** minimum sur le Data Agent Fabric
 
 > ⚠️ **Limitation actuelle :** Seule l'authentification utilisateur (OBO) est supportée. Les Service Principal Names (SPN) ne sont pas supportés.
