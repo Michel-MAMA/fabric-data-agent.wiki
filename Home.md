@@ -187,6 +187,8 @@ Pour que le Data Agent soit accessible dans **Copilot Power BI** :
    - **Fabric capacity** → sélectionnez votre capacité F2+
    - **Premium capacity** → sélectionnez votre capacité P1+
 
+![Texte alternatif](https://github.com/Michel-MAMA/fabric-data-agent/blob/b5a3087d978da17d4bdd5b0c0ae20b79bfbf60d2/Name%20the%20workspace.png)
+
 ### 5.2 Assigner la capacité au workspace
 
 1. Dans les **paramètres du workspace** → **License info**
