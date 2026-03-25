@@ -230,9 +230,11 @@ Le Data Agent supporte **jusqu'à 5 sources de données** en combinaison libre.
 
 2. Rechercher **Lakehouse** et le créer
 
-   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/669a096eeaa90aab7c6605d2b90537b87e0821f1/images/creation%20of%20lake%20house.png" width="50%">
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/3d5fa4940e2f7e0fab7eb9762b6984783b50d8eb/images/lakehouse.png" width="50%">
 
 3. Nommer le Lakehouse (ex : `LH_SalesData`)
+
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/3d5fa4940e2f7e0fab7eb9762b6984783b50d8eb/images/name_create_lh.png" width="50%">
 
 #### Charger les données via Notebook (exemple AdventureWorks)
 
@@ -240,7 +242,14 @@ Le Data Agent supporte **jusqu'à 5 sources de données** en combinaison libre.
 
    <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/669a096eeaa90aab7c6605d2b90537b87e0821f1/images/create%20item%20for%20noteboke.png" width="50%">
 
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/b674a29475992511092d6b0e60ae9c2dc03cc427/images/create_notebook.png" width="50%">
+
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/b674a29475992511092d6b0e60ae9c2dc03cc427/images/notebook.png" width="50%">
+
+
 2. Dans l'Explorer, sélectionner **+ Data sources** et lier le Lakehouse
+
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/f8624aacc0edc4fb5be4a027165b2a3284d6475e/images/add_lh2nb.png" width="50%">
 
 3. Coller le code suivant dans une cellule :
 
@@ -258,6 +267,8 @@ for table in (pbar := tqdm(df_tables['table'].values)):
     df = pd.read_parquet(f"{base}/{table}.parquet")
     spark.createDataFrame(df).write.mode('overwrite').saveAsTable(table)
 ```
+
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/5f07b4eea9c267d13490b93b70e320b4d598aa7f/images/paste_code2nb.png" width="50%">
 
 4. Cliquer **Run all**
 
