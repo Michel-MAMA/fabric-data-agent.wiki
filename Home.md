@@ -53,6 +53,10 @@ Utilisateur (langage naturel)
    Résultat structuré → Utilisateur
 ```
 
+
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/e383344ee5e6c32a51cdc92d814e9d65e9694c7a/images/dataagentrecap.jpg" width="75%">
+
+
 ### Canaux de déploiement disponibles
 
 | Canal | Type | Statut |
