@@ -25,7 +25,7 @@
 12. [Étape 10 — Déploiement : Copilot Power BI](#12-étape-10--déploiement--copilot-power-bi)
 13. [Étape 11 — Déploiement : Microsoft 365 Copilot & Teams](#13-étape-11--déploiement--microsoft-365-copilot--teams)
 14. [Étape 12 — Déploiement : Microsoft Copilot Studio](#14-étape-12--déploiement--microsoft-copilot-studio)
-15. [Étape 13 — Déploiement : Azure AI Foundry](#15-étape-13--déploiement--azure-ai-foundry)
+15. [Étape 13 — Déploiement : Microsoft Foundry](#15-étape-13--déploiement--azure-ai-foundry)
 16. [Étape 14 — Utilisation programmatique (API / Notebook)](#16-étape-14--utilisation-programmatique-api--notebook)
 17. [Tableau de référence des permissions](#17-tableau-de-référence-des-permissions)
 18. [Limites connues et bonnes pratiques](#18-limites-connues-et-bonnes-pratiques)
@@ -693,7 +693,9 @@ Utiliser le panneau de chat à droite pour valider que les questions sont bien r
 
 ---
 
-## 15. Étape 13 — Déploiement : Azure AI Foundry
+## 15. Étape 13 — Déploiement : Microsoft Foundry
+
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/5f0b3e9dafab831385cdf4bcca00a4b1e1d4764e/images/microsoft-foundry.jpg" width="100%">
 
 Cette intégration permet à vos agents Azure AI d'utiliser le Data Agent comme **source de connaissance** avec un accès sécurisé par identité (On-Behalf-Of).
 
