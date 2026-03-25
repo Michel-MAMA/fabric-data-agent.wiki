@@ -268,7 +268,7 @@ for table in (pbar := tqdm(df_tables['table'].values)):
     spark.createDataFrame(df).write.mode('overwrite').saveAsTable(table)
 ```
 
-   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/5f07b4eea9c267d13490b93b70e320b4d598aa7f/images/paste_code2nb.png" width="50%">
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/5f07b4eea9c267d13490b93b70e320b4d598aa7f/images/paste_code2nb.png" width="100%">
 
 4. Cliquer **Run all**
 
