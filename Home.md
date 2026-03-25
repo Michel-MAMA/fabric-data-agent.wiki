@@ -3,6 +3,7 @@
 
 > **Statut :** Preview (certaines fonctionnalités)  
 > **Mis à jour :** Mars 2026  
+> **Auteur :** Michel MAMA TOULOU 
 > **Sources officielles :** [Microsoft Learn – Fabric Data Science](https://learn.microsoft.com/en-us/fabric/data-science/)
 
 ---
