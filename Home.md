@@ -511,7 +511,7 @@ Après avoir amélioré le Draft, republier pour mettre à jour la version parta
 2. Saisir les adresses email des utilisateurs ou groupes de sécurité
 3. Sélectionner le niveau de permission approprié
 
-   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/77e425a23251210aa5f3b8c221e74e9b263bafad/images/draft%20publish.png" width="50%">
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/5f07b4eea9c267d13490b93b70e320b4d598aa7f/images/share%20permission.png" width="50%">
 
 ### 11.2 Modèles de permissions du Data Agent
 
@@ -725,7 +725,13 @@ Extraire le **workspace_id** et l'**artifact_id** depuis cette URL — ils sont 
 
 Pour retrouver l'URL :
 1. Dans le Data Agent Fabric → **Settings**
+
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/67a5f2f13f034d54da6c98a9108e1c0338194563/images/dataagentsettings.png" width="50%">
+
 2. Section **Publishing** → copier l'URL de l'endpoint publié
+
+   <img src="https://github.com/Michel-MAMA/fabric-data-agent/blob/67a5f2f13f034d54da6c98a9108e1c0338194563/images/workspaceid_artefactid.png" width="50%">
+
 
 ### 15.3 Ajouter le Data Agent via l'interface Foundry (UI)
 
