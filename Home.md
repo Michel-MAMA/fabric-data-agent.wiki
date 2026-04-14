@@ -445,7 +445,6 @@ ORDER BY TotalSales DESC
 
 1. Utiliser le **chat central** pour poser des questions en langage naturel
 2. Exemples de questions à tester :
-   - "Quel est le total des ventes du mois dernier ?"
    - "Quels clients ont acheté plus de 5 fois ?"
    - "Montre-moi les ventes par région géographique"
 
